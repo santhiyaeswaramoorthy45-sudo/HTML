@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Media Center</title>
+    <style>
+        .move{
+            display:block;
+            margin:auto;
+            animation:move 5s infinite;
+        }
+        @keyframes move{
+            from{transform:translateX(-150px);}
+            to{transform:translateX(150px);}
+        }
+
+    </style>
+</head>
+<body style="background-color: lightgreen;font-family: Arial;">
+    <h1 align="center">Media Elements </h1>
+
+    <h1>Image</h1>
+    <img src="image.jpg" alt="Sample Image" width="200" height="400"class="move">
+
+    <h1>Audio</h1>
+    <audio controls autoplay unmuted loop>
+        <source src="audio.mp4" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+    
+    <h1>Video</h1>
+    <video controls autoplay unmuted loop width="400" height="300" controls>
+        <source src="video.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+</body>
+</html>
+</body>
+</html>
